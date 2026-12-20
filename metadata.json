@@ -1,0 +1,6 @@
+{
+  "name": "BreakPulse",
+  "description": "Quick calming mini-games and breathing resets for working people who need a mindful refresh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

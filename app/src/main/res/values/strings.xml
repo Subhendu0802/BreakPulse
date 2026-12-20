@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">BreakPulse</string>
+    <string name="tagline">Reset your mind in 60 seconds</string>
+
+    <!-- Navigation -->
+    <string name="nav_games">Games</string>
+    <string name="nav_breathe">Breathe</string>
+    <string name="nav_stats">Stats</string>
+
+    <!-- Home Hub -->
+    <string name="quick_shuffle">Quick Refresh</string>
+    <string name="hero_subtitle">Take a calm 1-minute pause between tasks.</string>
+    <string name="breaks_today_label">Breaks today</string>
+    <string name="streak_label">Day streak</string>
+    <string name="minutes_label">Min refreshed</string>
+    <string name="section_mini_games">Refresh Mini-Games</string>
+    <string name="section_mini_games_sub">Designed to rest tired eyes and reset focus</string>
+    <string name="best_prefix">Best</string>
+    <string name="play_now">Play</string>
+
+    <!-- Game Metadata -->
+    <string name="game_color_calm_title">Color Calm</string>
+    <string name="game_color_calm_sub">Spot the odd tile • Eye reset</string>
+    <string name="game_zen_stack_title">Zen Stack</string>
+    <string name="game_zen_stack_sub">Tap to balance • Steady rhythm</string>
+    <string name="game_bubble_pop_title">Bubble Pop</string>
+    <string name="game_bubble_pop_sub">Burst calm orbs • Stress relief</string>
+    <string name="game_memory_pair_title">Memory Pair</string>
+    <string name="game_memory_pair_sub">Match calm icons • Brain spark</string>
+
+    <!-- Common Game Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_replay">Play Again</string>
+    <string name="action_home">All Games</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="game_over_title">Refreshed!</string>
+    <string name="new_best_badge">New Best</string>
+    <string name="score_label">Score</string>
+    <string name="moves_label">Moves</string>
+    <string name="time_label">Time</string>
+    <string name="level_label">Level</string>
+    <string name="combo_label">Combo</string>
+
+    <!-- Color Calm -->
+    <string name="color_calm_hint">Tap the tile with a slightly different shade</string>
+
+    <!-- Zen Stack -->
+    <string name="zen_stack_tap_hint">Tap anywhere to drop</string>
+    <string name="zen_stack_perfect">Perfect!</string>
+
+    <!-- Bubble Pop -->
+    <string name="bubble_pop_hint">Tap floating orbs to pop • Gold = +3</string>
+
+    <!-- Memory Pair -->
+    <string name="memory_pair_hint">Find all matching pairs to clear your mind</string>
+
+    <!-- Breathe -->
+    <string name="breathe_title">Desk Reset</string>
+    <string name="breathe_subtitle">Gentle guided pauses for eyes and shoulders</string>
+    <string name="breathe_box_mode">Box Breath</string>
+    <string name="breathe_box_desc">4-4-4-4 calm rhythm</string>
+    <string name="breathe_eye_mode">20-20-20 Eyes</string>
+    <string name="breathe_eye_desc">Look 20 ft away for 20s</string>
+    <string name="breathe_relax_mode">4-7-8 Unwind</string>
+    <string name="breathe_relax_desc">Release shoulder tension</string>
+    <string name="breathe_start">Begin Pause</string>
+    <string name="breathe_stop">Finish</string>
+    <string name="breathe_done">Pause Complete</string>
+    <string name="phase_inhale">Inhale slowly</string>
+    <string name="phase_hold">Hold gently</string>
+    <string name="phase_exhale">Exhale softly</string>
+    <string name="phase_rest">Rest &amp; soften</string>
+    <string name="phase_look_away">Look 20 ft away</string>
+    <string name="phase_blink">Slow gentle blinks</string>
+    <string name="phase_ready">Ready when you are</string>
+
+    <!-- Stats & Preferences -->
+    <string name="stats_title">Refresh Log</string>
+    <string name="stats_subtitle">Every tiny pause builds lasting focus</string>
+    <string name="stats_personal_bests">Personal Bests</string>
+    <string name="stats_preferences">Comfort Preferences</string>
+    <string name="pref_haptics">Gentle haptics</string>
+    <string name="pref_haptics_sub">Soft tactile feedback while playing</string>
+    <string name="pref_sound">Calm chimes</string>
+    <string name="pref_sound_sub">Subtle acoustic notes on pop and match</string>
+    <string name="pref_dark_mode">Dark sanctuary</string>
+    <string name="pref_dark_mode_sub">Easy on eyes during late sessions</string>
+    <string name="pref_dark_system">System</string>
+    <string name="pref_dark_light">Light</string>
+    <string name="pref_dark_dark">Dark</string>
+    <string name="stats_reset_progress">Reset saved progress</string>
+    <string name="stats_reset_confirm_title">Reset all progress?</string>
+    <string name="stats_reset_confirm_body">This clears your local best scores, break counts, and streak.</string>
+    <string name="stats_reset_confirm_btn">Reset</string>
+    <string name="stats_cancel">Cancel</string>
+    <string name="stats_recent_sessions">Recent Breaks</string>
+    <string name="stats_empty_sessions">Complete a mini-game or breathing pause to see your break history here.</string>
+    <string name="not_played_yet">Not played yet</string>
+</resources>
